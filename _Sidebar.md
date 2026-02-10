@@ -5,7 +5,8 @@
 # Projeto
 
 - [[Nexus Aetheria]]
-- [[Nexus Gaio]]
+- Nexus Gaio
+  - [[Nexus Gaio]]
 - [[Nexus Lex]]
 
 ---
